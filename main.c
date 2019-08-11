@@ -24,4 +24,6 @@ main()
 
     StringReverse(text);
     printf("Reversed string: \"%s\"\n", text);
+
+    return 0;
 }
